@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="colorPrimary">#0288D1</color>      <!-- azul -->
+    <color name="colorPrimaryDark">#01579B</color>
+    <color name="colorPrimaryLight">#4FC3F7</color>
+    <color name="colorAccent">#FFC107</color>
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Este menú define los items que aparecerán en el Navigation Drawer -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+
+        <!-- IMPORTANTE: Los IDs deben coincidir con los del navigation.xml -->
+        <item
+            android:id="@+id/homeFragment"
+            android:icon="@drawable/ic_home"
+            android:title="Home" />
+
+        <item
+            android:id="@+id/asirFragment"
+            android:icon="@drawable/ic_asir"
+            android:title="ASIR" />
+
+        <item
+            android:id="@+id/dawFragment"
+            android:icon="@drawable/ic_daw"
+            android:title="DAW" />
+
+        <item
+            android:id="@+id/damFragment"
+            android:icon="@drawable/ic_dam"
+            android:title="DAM" />
+
+    </group>
+    <group
+        android:id="@+id/g1"
+        android:checkableBehavior="single"
+        android:enabled="true">
+        <item
+            android:id="@+id/acercaFragment"
+            android:icon="@drawable/ic_about"
+            android:title="Acerca de" />
+    </group>
+
+</menu>
